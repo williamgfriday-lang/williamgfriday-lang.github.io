@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>The Ten Free Tools — Braille Bridges LLC</title>
+  <meta name="description" content="Ten free tools for blind people, by voice, at braillebridges.com. No login. No forms. No cost. The free website scan is live now; the rest roll out one by one, each proven before it is announced." />
+  <style>
+    :root { --page:#ffd700; --ink:#111111; --red:#8b0000; }
+    * { box-sizing: border-box; }
+    html { background: var(--page); color: var(--ink); }
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; font-weight: 700;
+           font-size: 1.35rem; line-height: 1.5; padding: 1.5rem; }
+    main { max-width: 52rem; margin: 0 auto; }
+    .insignia { display:block; width: 160px; height:auto; margin: 0 auto 1rem; }
+    h1 { font-size: 2.6rem; font-weight: 900; text-align:center; text-transform: uppercase; letter-spacing:.02em; }
+    h2 { font-size: 1.8rem; font-weight: 900; margin-top: 2.2rem; }
+    .biz { text-align:center; font-size:1.6rem; font-weight:900; text-transform:uppercase; }
+    .tag { text-align:center; font-size:1.3rem; }
+    #tap-to-listen { display:block; margin: 1.5rem auto; background: var(--red); color:#ffffff;
+      font-size: 1.8rem; font-weight: 900; text-transform: uppercase; border: 4px solid #111111;
+      border-radius: 1rem; padding: 1.2rem 2.2rem; cursor: pointer; min-height: 64px; min-width: 64px; }
+    #tap-to-listen:focus-visible { outline: 5px solid #111111; outline-offset: 3px; }
+    .state { font-weight: 900; text-transform: uppercase; }
+    .live { background:#111111; color:#ffd700; padding:.1rem .6rem; border-radius:.4rem; }
+    a { color:#111111; text-decoration: underline; font-weight:900; }
+    a:focus-visible { outline: 5px solid #111111; outline-offset: 3px; }
+    footer { margin-top:3rem; text-align:center; }
+  </style>
+</head>
+<body>
+<main>
+  <img class="insignia" src="icon.webp" alt="Braille Bridges insignia" />
+  <p class="biz">Braille Bridges</p>
+  <h1>The Ten Free Tools</h1>
+  <p class="tag">Ten things blind people look for every day and can't find — free, by voice, right here. No login. No forms. No information to give. Built by a blind man who got tired of the walls too.</p>
+
+  <button id="tap-to-listen" type="button" aria-controls="page-narration">Tap to Listen</button>
+  <audio id="page-narration" src="tools-narration.mp3" preload="metadata"></audio>
+  <script>
+    document.getElementById('tap-to-listen').addEventListener('click', function () {
+      var a = document.getElementById('page-narration');
+      if (a.paused) { a.play(); this.textContent = 'Pause'; }
+      else { a.pause(); this.textContent = 'Tap to Listen'; }
+    });
+  </script>
+
+  <h2>1. Free Website Scan — <span class="state live">Live now</span></h2>
+  <p>Point us at any website. We'll tell you, in plain words, whether a blind person can actually use it. <a href="scan.html">Go to the free scan</a>.</p>
+
+  <h2>2. PDF Reader — <span class="state live">Live now</span></h2>
+  <p>Send us the PDF nobody tagged — the bank statement, the bill, the benefits letter. We'll read it back to you, in order, in plain text and out loud.</p>
+  <p><a href="mailto:williamgfriday@gmail.com?subject=PDF%20Reader%20%E2%80%94%20please%20read%20my%20PDF&amp;body=Attach%20your%20PDF%20to%20this%20email%20and%20send.%20We%20reply%20with%20the%20plain%20text%20and%20a%20spoken%20recording.">Use the PDF Reader — email us your PDF</a>. Attach the PDF to the email that opens; we reply with the plain text and a spoken recording.</p>
+
+  <h2>3. Describe This Page — <span class="state live">Live now</span></h2>
+  <p>Paste any web address. We'll tell you what's on it — pictures described, buttons named in plain words.</p>
+  <p><a href="mailto:williamgfriday@gmail.com?subject=Describe%20This%20Page&amp;body=Page%20address%20to%20describe%3A%20">Use Describe This Page — email us the page address</a>. Put the web address in the email that opens; we reply with the description in plain text.</p>
+
+  <h2>4. Describe This Picture — <span class="state live">Live now</span></h2>
+  <p>A letter, a label, a screen you can't read. Send the photo. We'll tell you what it says.</p>
+  <p><a href="mailto:williamgfriday@gmail.com?subject=Describe%20This%20Picture&amp;body=Attach%20your%20photo%20to%20this%20email%20and%20send.%20We%20reply%20with%20what%20it%20shows%20and%20what%20it%20says.">Use Describe This Picture — email us your photo</a>. Attach the photo to the email that opens; we reply with what it shows and what it says, in plain text.</p>
+
+  <h2>5. Barrier Buster — <span class="state">Rolling out</span></h2>
+  <p>Hit a wall? A CAPTCHA, a form that won't finish? Tell us the site. We scan it free and the owner hears from us — with your barrier in writing.</p>
+
+  <h2>6. Form Walkthrough — <span class="state">Rolling out</span></h2>
+  <p>Any form, walked through out loud: what each box wants, in order, before you type a thing.</p>
+
+  <h2>7. Is This Site Blind-Friendly? — <span class="state">Rolling out</span></h2>
+  <p>Type a business name. Get its accessibility score in plain language — from real scans, not guesses.</p>
+
+  <h2>8. Screen Reader Command Cards — <span class="state">Rolling out</span></h2>
+  <p>JAWS, NVDA, VoiceOver — one job per card, in audio and braille-ready text. No forum-diving.</p>
+
+  <h2>9. Free Resources Board — <span class="state">Rolling out</span></h2>
+  <p>Grants, free tech, programs and deadlines for blind people — hunted daily, kept current.</p>
+
+  <h2>10. Ask Braille Bridges — <span class="state">Rolling out</span></h2>
+  <p>Call (616) 349-8187, ask out loud, get an answer back by voice. The best questions air on Access Weekly.</p>
+
+  <footer>
+    <p>Every tool is free. A tool is only marked "Live now" after we have tested it ourselves and logged the proof. <a href="tools.txt">Read this page as plain text</a>.</p>
+    <p>Braille Bridges LLC — built blind, for blind people. (616) 349-8187</p>
+  </footer>
+</main>
+</body>
+</html>
