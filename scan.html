@@ -136,5 +136,40 @@
   </footer>
 
 </div>
+
+<!-- Scan conversion event (Daily Learning Engine, 2026-12-11): a validated form
+     submission fires the GA4 event "scan_request" before the browser navigates
+     to Google Forms, so scan requests register as tracked conversions.
+     The submit event only fires after the browser's built-in validation passes
+     (both fields are required), so this counts real requests, not clicks. -->
+<script>
+  (function () {
+    var form = document.querySelector('form');
+    if (!form) return;
+    form.addEventListener('submit', function (e) {
+      if (form.dataset.gaSent) return; // fire once, never block the request
+      e.preventDefault();
+      var done = false;
+      function proceed() {
+        if (done) return;
+        done = true;
+        form.dataset.gaSent = '1';
+        form.submit();
+      }
+      if (typeof gtag === 'function') {
+        gtag('event', 'scan_request', {
+          event_category: 'conversion',
+          event_label: 'free_first_page_scan',
+          transport_type: 'beacon',
+          event_callback: proceed,
+          event_timeout: 2000
+        });
+        setTimeout(proceed, 2000); // fallback: the request goes through regardless
+      } else {
+        proceed();
+      }
+    });
+  })();
+</script>
 </body>
 </html>
