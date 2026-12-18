@@ -54,22 +54,22 @@
   </script>
 
   <h2>1. Free Website Scan — <span class="state live">Live now</span></h2>
-  <p>Point us at any website. We'll tell you, in plain words, whether a blind person can actually use it. <a href="scan.html?utm_source=tools&utm_medium=website&utm_campaign=scan-door">Go to the free scan</a>.</p>
+  <p>Point us at any website. We'll tell you, in plain words, whether a blind person can actually use it. <a href="scan.html?utm_source=tools&utm_medium=website&utm_campaign=scan-door" data-tool-event="tool_start_free_website_scan">Go to the free scan</a>.</p>
 
   <p>Scanned a business’s website and found barriers? <strong>Tell the business</strong> — send them this page. Every barrier reported is a door that can get fixed.</p>
   <h2>2. PDF Reader — <span class="state live">Live now</span></h2>
   <p>Send us the PDF nobody tagged — the bank statement, the bill, the benefits letter. We'll read it back to you, in order, in plain text and out loud.</p>
-  <p><a href="mailto:williamgfriday@gmail.com?subject=PDF%20Reader%20%E2%80%94%20please%20read%20my%20PDF&amp;body=Attach%20your%20PDF%20to%20this%20email%20and%20send.%20We%20reply%20with%20the%20plain%20text%20and%20a%20spoken%20recording.">Use the PDF Reader — email us your PDF</a>. Attach the PDF to the email that opens; we reply with the plain text and a spoken recording.</p>
+  <p><a href="mailto:williamgfriday@gmail.com?subject=PDF%20Reader%20%E2%80%94%20please%20read%20my%20PDF&amp;body=Attach%20your%20PDF%20to%20this%20email%20and%20send.%20We%20reply%20with%20the%20plain%20text%20and%20a%20spoken%20recording." data-tool-event="tool_start_pdf_reader">Use the PDF Reader — email us your PDF</a>. Attach the PDF to the email that opens; we reply with the plain text and a spoken recording.</p>
 
   <p><strong>How it works today:</strong> by email — you send the document, we read it back and reply. Your document is used only to read it to you. It is not kept, shared, or used for anything else.</p>
   <h2>3. Describe This Page — <span class="state live">Live now</span></h2>
   <p>Paste any web address. We'll tell you what's on it — pictures described, buttons named in plain words.</p>
-  <p><a href="mailto:williamgfriday@gmail.com?subject=Describe%20This%20Page&amp;body=Page%20address%20to%20describe%3A%20">Use Describe This Page — email us the page address</a>. Put the web address in the email that opens; we reply with the description in plain text.</p>
+  <p><a href="mailto:williamgfriday@gmail.com?subject=Describe%20This%20Page&amp;body=Page%20address%20to%20describe%3A%20" data-tool-event="tool_start_describe_page">Use Describe This Page — email us the page address</a>. Put the web address in the email that opens; we reply with the description in plain text.</p>
 
   <p><strong>How it works today:</strong> by email — you send the page address, we read the page and reply with the description.</p>
   <h2>4. Describe This Picture — <span class="state live">Live now</span></h2>
   <p>A letter, a label, a screen you can't read. Send the photo. We'll tell you what it says.</p>
-  <p><a href="mailto:williamgfriday@gmail.com?subject=Describe%20This%20Picture&amp;body=Attach%20your%20photo%20to%20this%20email%20and%20send.%20We%20reply%20with%20what%20it%20shows%20and%20what%20it%20says.">Use Describe This Picture — email us your photo</a>. Attach the photo to the email that opens; we reply with what it shows and what it says, in plain text.</p>
+  <p><a href="mailto:williamgfriday@gmail.com?subject=Describe%20This%20Picture&amp;body=Attach%20your%20photo%20to%20this%20email%20and%20send.%20We%20reply%20with%20what%20it%20shows%20and%20what%20it%20says." data-tool-event="tool_start_describe_picture">Use Describe This Picture — email us your photo</a>. Attach the photo to the email that opens; we reply with what it shows and what it says, in plain text.</p>
 
   <p><strong>How it works today:</strong> by email — you send the photo, we describe what it shows and what it says, and reply. Your photo is used only for your description and is not kept.</p>
   <h2>5. Barrier Buster — <span class="state">Rolling out</span></h2>
@@ -100,5 +100,25 @@
   <h2>Go deeper — the Braille Bridges store</h2>
   <p>Free is where we start. When you want the full system, our store carries the free Deposit-Day Checklist, $9 samples, and the Accessibility Trifecta (all three courses, $49): <a href="https://willfriday.gumroad.com">willfriday.gumroad.com</a>.</p>
   <p>Start free: <a href="https://willfriday.gumroad.com/l/knmyiz">the Deposit-Day Checklist</a> — the same checklist we use, free to download.</p>
+
+<!-- Per-tool start counting (Front Door Program, 2026-12-18): each live tool's
+     call to action fires one distinct GA4 event. Distinct event names keep the
+     counts readable in GA4's standard Events report without custom dimensions.
+     A click records a tool start/intent; completed email requests are counted
+     separately from the resulting Gmail messages, and scan submissions from
+     the existing scan_request event on scan.html. -->
+<script>
+  document.querySelectorAll('[data-tool-event]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      if (typeof gtag === 'function') {
+        gtag('event', link.getAttribute('data-tool-event'), {
+          event_category: 'free_tools',
+          event_label: link.getAttribute('data-tool-event'),
+          transport_type: 'beacon'
+        });
+      }
+    });
+  });
+</script>
 </body>
 </html>
