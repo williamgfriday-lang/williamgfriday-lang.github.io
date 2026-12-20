@@ -11,7 +11,7 @@
 
 ## The Accessibility Debt Map
 
-- The Debt Map (https://braillebridges.com/debt-map.html): a public, searchable map of the accessibility debt found across the business websites Braille Bridges has scanned — 215 businesses, 4,350 barriers counted, business by business.
+- The Debt Map (https://braillebridges.com/debt-map.html): a public, searchable map of the accessibility debt found across the business websites Braille Bridges has scanned — 215 businesses, 4,645 barriers counted, business by business.
 
 ## Free Tools
 
