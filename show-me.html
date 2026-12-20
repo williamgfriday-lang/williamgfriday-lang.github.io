@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Show Me — What a Braille Bridges Scan Finds | Braille Bridges</title>
+  <meta name="description" content="Show me: a plain-words sample of what a Braille Bridges free first-page scan finds — the barriers blind visitors hit, named one by one. Then scan your own first page free." />
+  <style>
+    :root { --page:#ffd700; --ink:#111111; }
+    * { box-sizing: border-box; }
+    html { background: var(--page); color: var(--ink); }
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; font-weight: 700;
+           font-size: 1.35rem; line-height: 1.5; padding: 1.5rem; }
+    main { max-width: 52rem; margin: 0 auto; }
+    .insignia { display:block; width: 160px; height:auto; margin: 0 auto 1rem; }
+    h1 { font-size: 2.6rem; font-weight: 900; text-align:center; text-transform: uppercase; letter-spacing:.02em; }
+    h2 { font-size: 1.8rem; font-weight: 900; margin-top: 2.2rem; }
+    .biz { text-align:center; font-size:1.6rem; font-weight:900; text-transform:uppercase; }
+    .tag { text-align:center; font-size:1.3rem; }
+    a { color:#111111; text-decoration: underline; font-weight:900; }
+    a:focus-visible { outline: 5px solid #111111; outline-offset: 3px; }
+    .sample { border:4px solid #111111; padding:1.25rem 1.5rem; margin-top:1.5rem; }
+    .sample ul { margin:.5rem 0; padding-left:1.4rem; }
+    .sample li { margin:.35rem 0; }
+    footer { margin-top:3rem; text-align:center; }
+  </style>
+<!-- Google tag (gtag.js) — Braille Bridges counter, same tag as the rest of the site -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-51HRE40XWQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-51HRE40XWQ');
+</script>
+</head>
+<body>
+<main>
+  <img class="insignia" src="icon.webp" alt="Braille Bridges insignia" />
+  <p class="biz">Braille Bridges</p>
+  <h1>Show Me</h1>
+  <p class="tag">You found a barrier — or we found one on your site. Fair question: show me. Here is exactly what a Braille Bridges scan shows you, in plain words.</p>
+
+  <!-- "Show me" front-door asset (built 2026-12-19, SOURCE ONLY — not deployed).
+       Front-door flow of record: finding -> "show me" -> intake question ->
+       route (bbvoice-frontdoor-manager-charter-2026-12-18.md §(c)).
+       The sample below is the sealed sample already published on scan.html,
+       labelled as an illustration — it is NOT a real site's results, and no
+       barrier count here is claimed for any real website (Answer Engine
+       Part 5, Basis A: counts come from real scans or they don't appear). -->
+  <div class="sample">
+    <p><strong>Sample results</strong> (illustration — your scan reports your real numbers):</p>
+    <p>We checked your homepage and found <strong>14 barriers</strong> for blind and low-vision visitors:</p>
+    <ul>
+      <li><strong>6</strong> images with no description, so a screen reader says nothing</li>
+      <li><strong>4</strong> links that only say “click here,” with no hint where they go</li>
+      <li><strong>3</strong> form fields with no label, so they can’t be filled in by voice or screen reader</li>
+      <li><strong>1</strong> heading order problem that scrambles the page for assistive technology</li>
+    </ul>
+    <p>Every result names what was found, where it is, and what it means for your visitors. Barriers found — that’s the whole report, shown plainly.</p>
+  </div>
+
+  <h2>Now show me mine</h2>
+  <p>Your first page is free — one page, checked the way a blind visitor experiences it, findings in plain language. <a href="scan.html" data-show-me-event="show_me_scan_click">Scan my first page free</a>.</p>
+
+  <h2>Then what?</h2>
+  <p>If your scan finds barriers, the next step is the <strong>$299 scan AND fix</strong>: we scan your whole site, fix every mechanical barrier the scan found, and verify each fix by re-scan, with the before-and-after evidence to prove it. Or talk it through first: <a href="booking.html">book a 20-minute appointment</a>, or ask your question on the <a href="intake.html">Ask Braille Bridges</a> page.</p>
+  <p>Prefer the phone? Call <a href="tel:+16163498187">(616) 349-8187</a>.</p>
+
+  <footer>
+    <p>Braille Bridges LLC — built blind, for blind people. (616) 349-8187</p>
+    <p><a href="index.html">Home</a> · <a href="tools.html">Ten Free Tools</a> · <a href="scan.html">Free website scan</a> · <a href="booking.html">Book a talk</a></p>
+  </footer>
+</main>
+
+<script>
+  document.querySelectorAll('[data-show-me-event]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      if (typeof gtag === 'function') {
+        gtag('event', link.getAttribute('data-show-me-event'), {
+          event_category: 'front_door',
+          event_label: link.getAttribute('data-show-me-event'),
+          transport_type: 'beacon'
+        });
+      }
+    });
+  });
+</script>
+</body>
+</html>

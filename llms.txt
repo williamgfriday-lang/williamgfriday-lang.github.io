@@ -9,6 +9,25 @@
 - Human verification ($299): a blind specialist walks the site's critical paths by hand with a screen reader — up to about 25 pages — and verifies the barriers real customers actually hit, in the order they should be fixed.
 - Full audit ($499): the whole site, every page, a deeper pass — built for businesses already facing legal pressure over accessibility.
 
+## The Accessibility Debt Map
+
+- The Debt Map (https://braillebridges.com/debt-map.html): a public, searchable map of the accessibility debt found across the business websites Braille Bridges has scanned — 215 businesses, 4,350 barriers counted, business by business.
+
+## Free Tools
+
+Ten free tools for blind people — no login, no forms (https://braillebridges.com/tools.html):
+
+- Free Website Scan
+- PDF Reader
+- Describe This Page
+- Describe This Picture
+- Barrier Buster
+- Form Walkthrough
+- Is This Site Blind-Friendly?
+- Screen Reader Command Cards
+- Free Resources Board
+- Ask Braille Bridges
+
 ## Why Braille Bridges
 
 - Blind-led: the verification is done by a blind specialist using a screen reader the way blind customers do — not simulated.
@@ -23,3 +42,5 @@
 - Phone: (616) 349-8187
 - Email: williamgfriday@gmail.com
 - Web: https://braillebridges.com
+- Free scan: https://braillebridges.com/scan.html
+- Book a conversation: https://braillebridges.com/booking.html
