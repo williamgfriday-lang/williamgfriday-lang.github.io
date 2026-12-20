@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://braillebridges.com/sitemap.xml
